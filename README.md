@@ -1,6 +1,6 @@
 # Hi, I'm Haoyuan Xu 👋
 
-B.Sc. student in **Electrical Engineering and Information Technology at the Technical University of Munich (TUM)**.
+B.Sc. student in **Electrical Engineering and Information Technology at the Technical University of Munich**.
 
 I’m interested in how circuits are designed, simulated and improved. Most of my current work is around **CMOS analog circuits** and **Python tools for automating LTspice workflows**. I also work with digital hardware and embedded systems as part of my engineering studies.
 
