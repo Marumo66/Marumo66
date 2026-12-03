@@ -2,7 +2,9 @@
 
 B.Sc. student in **Electrical Engineering and Information Technology at the Technical University of Munich**.
 
-I’m interested in how circuits are designed, simulated and improved. Most of my current work is around **CMOS analog circuits** and **Python tools for automating LTspice workflows**. I also work with digital hardware and embedded systems as part of my engineering studies.
+I’m interested in how circuits are designed, simulated and improved. Most of my current work is around **CMOS analog circuits** and **Python tools for automating LTspice workflows**. I also work with digital hardware and embedded systems as part of my engineering studies. 
+
+I've always had a idea that whether the TRADE-OFF in Analog Circuit Design can be Automated. Since I‘ve never took a SINGLE Python class in my Uni before(I learned Python basically all by my self on BiliBili), I developed a software with my dear College SIR GPT that half Automates the Trade-off session in LTspice. Its not perfect but it worked. And Sometimes it helps. I'm still building the launcher on Mac right now. I'll keep it updated.
 
 ## Featured Projects
 
