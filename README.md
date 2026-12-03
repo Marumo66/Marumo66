@@ -34,7 +34,7 @@ The project has **109 unit tests** and a GitHub Actions test workflow covering P
 
 ## Technical Background
 
-- **Programming:** Python, C, C++, MATLAB
+- **Programming:** Python(basic), C, C++, MATLAB
 - **Digital hardware:** VHDL
 - **Embedded systems:** AVR microcontrollers, register-level programming, timers, interrupts and PWM
 - **Circuit design and simulation:** LTspice, DC/AC/transient analysis, CMOS analog circuits
